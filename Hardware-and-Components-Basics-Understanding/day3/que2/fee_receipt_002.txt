@@ -1,5 +1,0 @@
-SAI COACHING CLASSES - VADODARA
-Fee Receipt: fee_receipt_002.txt
-Student: Demo Student
-Status: PAID
-Thank you!
