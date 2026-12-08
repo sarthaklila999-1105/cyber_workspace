@@ -1,7 +1,0 @@
-component,make_model,key_spec,user_replaceable
-Motherboard,HP Victus 15-fa1xxx System Board,Intel Integrated SoC Mobile Mainboard,no
-CPU,Intel Core i7-13620H,10 Cores / 16 Threads up to 4.9 GHz,no
-RAM,16 GB DDR4 SO-DIMM (2x8GB or 1x16GB),16 GB / 3200 MHz (2 User-Accessible Slots),yes
-Storage,M.2 2280 PCIe Gen4 NVMe SSD,512 GB TLC SSD,yes
-GPU,NVIDIA GeForce RTX 4060 Laptop GPU,8 GB GDDR6 / 75W TGP,no
-Power Source,HP Smart AC Power Adapter,200W Output,yes
