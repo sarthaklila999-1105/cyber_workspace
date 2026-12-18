@@ -1,0 +1,47 @@
+NETWORK CONFIGURATION DETAILS
+
+1. LAPTOP
+---------
+Connection-specific DNS Suffix : (blank)
+Description                    : Intel(R) Wi-Fi 6E AX211 160MHz
+Physical (MAC) Address         : 2C-7B-A0-9B-9D-94
+DHCP Enabled                   : Yes
+Autoconfiguration Enabled      : Yes
+IPv6 Address                   : 2405:201:202a:a048:3294:b08c:67ad:3f63 (Preferred)
+Temporary IPv6 Address         : 2405:201:202a:a048:dd87:3b08:2ea9:3f5e (Preferred)
+Link-local IPv6 Address        : fe80::32a:ac60:1906:f3ad%16 (Preferred)
+IPv4 Address                   : 192.168.29.113 (Preferred)
+Subnet Mask                    : 255.255.255.0
+Lease Obtained                 : 17 December 2026 3.58.17 PM
+Lease Expires                  : 18 December 2026 1.22.16 PM
+Default Gateway                : fe80::9ed4:a6ff:fe32:e23e%16
+                                 192.168.29.1
+DHCP Server                    : 192.168.29.1
+DHCPv6 IAID                    : 170687392
+DHCPv6 Client DUID             : 00-01-00-01-2E-0A-5E-33-28-C5-C8-58-AE-FA
+DNS Servers                    : 2405:201:202a:a048::c0a8:1d01
+                                 192.168.29.1
+                                 2405:201:202a:a048::c0a8:1d01
+NetBIOS over Tcpip             : Enabled
+
+2. MOBILE
+---------
+Security                       : WPA/WPA2-Personal
+MAC Address                    : 6a:29:81:c2:66:c6 (Random)
+IPv4 Address                   : 192.168.29.146
+IPv6 Addresses                 : fe80::6829:81ff:fec2:66c6
+                                 2405:201:202a:a048:6829:81ff:fec2:66c6
+                                 2405:201:202a:a048:b082:4c02:16df:5397
+Proxy                          : None
+IP Settings                    : DHCP
+Privacy                        : Use random MAC address
+Metered                        : Detect automatically
+
+3. COMPARISON
+-------------
+IPv4       : Laptop 192.168.29.113, Mobile 192.168.29.146
+IPv6 prefix: Both use 2405:201:202a:a048
+IP setup   : Both use DHCP
+MAC        : Mobile uses a random MAC address
+Network    : The matching IPv4 range and IPv6 prefix indicate that both
+             devices are on the same local network.
