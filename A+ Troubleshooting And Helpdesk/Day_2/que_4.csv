@@ -1,0 +1,4 @@
+Ticket_ID,Symptom,First_Tool,Command_Run,Evidence_File,Verdict
+T1,Random restarts under load,Event log (Get-WinEvent),"Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='disk','Microsoft-Windows-WHEA-Logger','Microsoft-Windows-Kernel-Power';StartTime=(Get-Date).AddDays(-30)} -ErrorAction SilentlyContinue | Group-Object ProviderName,Id | Select-Object Count,Name",hardware_event_hunt.txt,PENDING - real evidence not yet collected
+T2,Slow terminal with disk at 100 percent,Performance counters (Get-Counter),Get-Counter '\PhysicalDisk(_Total)\% Disk Time' -SampleInterval 2 -MaxSamples 30,perf_load.csv,PENDING - real evidence not yet collected
+T3,No display on power-on,Visual and external monitor check,LAB ONLY,None,Not tested - lab only
